@@ -4,7 +4,7 @@ A Morley family adventure made in Godot, inspired by *The Morley-gon Trail* (Itt
 
 ## Play in your browser
 
-[The Vanagon Trail on itch.io](https://ittaieres.itch.io/the-vanagon-trail) is the family Christmas edition (restricted access). This public repository contains the playable Godot source with the optional finale recording left out.
+[The Vanagon Trail on itch.io](https://ittaieres.itch.io/the-vanagon-trail) is the Christmas edition (free and publicly playable). This public repository contains the playable Godot source with the optional finale recording left out.
 
 ## Play from source
 Open `project.godot` in Godot 4 (tested with 4.8, GL Compatibility), wait for assets to import, and press F5. No add-ons or dependencies.
