@@ -2,6 +2,10 @@
 
 A Morley family adventure made in Godot, inspired by *The Morley-gon Trail* (Ittai Eres, 2024). Hannah and the horse with no name get a 1985 Westfalia onto a 60-foot trailer, Matt strips the camper in Oregon, Rich's custom carpentry makes the Christmas miracle possible, and Kim helps bring Lonely Hearts Vintage to life.
 
+## Play in your browser
+
+[The Vanagon Trail on itch.io](https://ittaieres.itch.io/the-vanagon-trail) is the family Christmas edition (restricted access). This public repository contains the playable Godot source with the optional finale recording left out.
+
 ## Play from source
 Open `project.godot` in Godot 4 (tested with 4.8, GL Compatibility), wait for assets to import, and press F5. No add-ons or dependencies.
 
