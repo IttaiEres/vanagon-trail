@@ -1,0 +1,5 @@
+.godot/
+*.import
+assets/finale_christmas.mp3
+export/
+.DS_Store
